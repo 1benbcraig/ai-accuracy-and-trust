@@ -33,9 +33,9 @@ Prototype 1 is done as of October 27, 2026 (Ben's call). Still a prototype: it s
 | Folder | Contents |
 |---|---|
 | [`DEVLOG.md`](DEVLOG.md) | Dated decisions and turning points |
-| [`research/`](research/) | Two literature reviews (how accurate AI is; trust and showing uncertainty) and the full source list |
+| [`research/`](research/) | Two literature reviews (how accurate AI is; trust and showing uncertainty), the full source list, a comparison of legal and medical AI tools with ExSearch, the running list of The Verifier's known gaps, and three research findings in [`research/findings/`](research/findings/) |
 | [`app/`](app/) | The app, the reliable-source lists, and the 30-question test set |
-| [`examples/`](examples/) | Real conversations showing AI inaccuracy: an AI softening a false claim, and Claude wrongly saying it couldn't edit files |
+| [`examples/`](examples/) | Real conversations showing AI inaccuracy: an AI softening a false claim, Claude wrongly saying it couldn't edit files, and Gemini doubling down on a wrong answer (private details redacted) |
 | [`screenshots/`](screenshots/) | The app in use |
 
 ## Running it
