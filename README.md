@@ -1,14 +1,14 @@
-# AI accuracy and trust: Second Source (2S)
+# AI accuracy and trust: The Verifier (formerly Second Source / “2S”)
 
 > **"Why do we build machines that lie to us?"**
 
-This UX project explores the decisions made that resulted in so many common LLMs suffering from similar problems of inaccuracy. These bots can chat, but their untrustworthiness makes them highly flawed partners for many types of real, productive work. What was prioritized over accuracy, why, and what can we do to fix it?
+This UX project explores why common LLMs all suffer from similar problems of inaccuracy. These bots can chat, but their level of inaccuracy should disqualify them from many types of real, productive work. What was prioritized over accuracy, why, and what can we do to fix it?
 
-AI chatbots answer everything in the same fluent, confident voice, whether they're right or guessing. Users can't tell the difference.
+Currently, AI chatbots answer everything in the same fluent, confident voice, whether they “know” or are “guessing”. Users aren’t given any clues so they can tell the difference.
 
-**Second Source** is an experiment in making that difference visible. It gives an AI's answer with a confidence score for each claim, then automatically checks every claim against a list of reliable sources and shows both answers side by side. The goal is accurate trust: trusting AI exactly as much as it deserves, which is sometimes less.
+**The Verifier** is an experiment in making that difference visible. It gives the AI's answer with a confidence score for each claim, then automatically checks every claim against a list of reliable sources and shows both answers side by side. The Verifier also shows the types of thinking the AI used per claim, and how familiar the AI likely is with the given topic. The goal is accurate trust: informed users trusting AI exactly as much as it deserves, which is sometimes less.
 
-The name comes from the newsroom rule of confirming a claim with a second, independent source.
+The name “Second Source” comes from the newsroom rule of confirming a claim with a second, independent source.
 
 **Start with the [devlog](DEVLOG.md).** It walks through the decisions, reversals and test results so far.
 
