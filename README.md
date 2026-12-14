@@ -1,5 +1,7 @@
 # AI accuracy and trust: The Verifier (formerly Second Source / “2S”)
 
+**[Try The Verifier](https://verifier-wqsj.onrender.com/) · [Essay](https://ai-accuracy-essay.onrender.com/) · [Prototype 2 video](https://youtu.be/xGw2LScJHio) · [Portfolio](https://tinyurl.com/bencraig-portfolio)**
+
 > **"Why do we build machines that lie to us?"**
 
 This UX project explores why common LLMs all suffer from similar problems of inaccuracy. These bots can chat, but their level of inaccuracy should disqualify them from many types of real, productive work. What was prioritized over accuracy, why, and what can we do to fix it?
